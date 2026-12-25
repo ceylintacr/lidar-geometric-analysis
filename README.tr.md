@@ -1,12 +1,18 @@
 # LIDAR Geometrik Analiz
 
+[![Tests](https://github.com/ceylintacr/lidar-geometric-analysis/actions/workflows/test-and-publish.yml/badge.svg)](https://github.com/ceylintacr/lidar-geometric-analysis/actions/workflows/test-and-publish.yml)
+[![Canlı demo](https://img.shields.io/badge/canl%C4%B1%20demo-a%C3%A7-AD5470)](https://ceylintacr.github.io/lidar-geometric-analysis/)
+![C++17](https://img.shields.io/badge/C%2B%2B-17-00599C?logo=cplusplus&logoColor=white)
+
 [English](README.md) · **Türkçe**
 
 2 boyutlu bir LIDAR taramasını okur, içindeki duvarları ve köşeleri bulur, robotun en yakın köşeye uzaklığını ölçer. Geometri hesapları C++17 ile sıfırdan yazıldı, kütüphane kullanılmadı.
 
 **[Canlı demoyu aç](https://ceylintacr.github.io/lidar-geometric-analysis/)**: aynı C++ kodu tarayıcında çalışır, kendi taramanı da açabilirsin.
 
-![Duvarlar mavi, köşeler pembe, robottan en yakın köşeye noktalı çizgi](docs/screenshot.png)
+![Eksik verili bir taramada duvarları bulma](docs/demo.gif)
+
+<sub>Verisinin yaklaşık dörtte biri eksik bir tarama. İzin verilen boşluk büyüyünce kopuk duvarlar birleşiyor, küçülünce ayrılıyor.</sub>
 
 ## Neler yapabilirsin
 

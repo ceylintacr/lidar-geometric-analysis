@@ -1,12 +1,18 @@
 # LIDAR Geometric Analysis
 
+[![Tests](https://github.com/ceylintacr/lidar-geometric-analysis/actions/workflows/test-and-publish.yml/badge.svg)](https://github.com/ceylintacr/lidar-geometric-analysis/actions/workflows/test-and-publish.yml)
+[![Live demo](https://img.shields.io/badge/live%20demo-open-AD5470)](https://ceylintacr.github.io/lidar-geometric-analysis/)
+![C++17](https://img.shields.io/badge/C%2B%2B-17-00599C?logo=cplusplus&logoColor=white)
+
 **English** · [Türkçe](README.tr.md)
 
 Reads a 2D LIDAR scan, finds the walls and corners in it, and measures how far the robot is from the nearest corner. The geometry is written from scratch in C++17, with no libraries.
 
 **[Open the live demo](https://ceylintacr.github.io/lidar-geometric-analysis/)**: the same C++ code runs in your browser, and you can open your own scan.
 
-![Walls in blue, corners in pink, a dotted line from the robot to the nearest corner](docs/screenshot.png)
+![Finding walls in a scan with missing data](docs/demo.gif)
+
+<sub>A scan with about a quarter of its data missing. Raising the largest allowed gap joins the broken walls, lowering it splits them.</sub>
 
 ## What you can do
 

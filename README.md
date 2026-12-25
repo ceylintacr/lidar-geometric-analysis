@@ -6,7 +6,7 @@ Reads a 2D LIDAR scan, finds the walls and corners in it, and measures how far t
 
 **[Open the live demo](https://ceylintacr.github.io/lidar-geometric-analysis/)**: the same C++ code runs in your browser, and you can open your own scan.
 
-![Walls in green, corners in orange, a dotted line from the robot to the nearest corner](docs/screenshot.png)
+![Walls in blue, corners in pink, a dotted line from the robot to the nearest corner](docs/screenshot.png)
 
 ## What you can do
 

@@ -6,7 +6,7 @@
 
 **[Canlı demoyu aç](https://ceylintacr.github.io/lidar-geometric-analysis/)**: aynı C++ kodu tarayıcında çalışır, kendi taramanı da açabilirsin.
 
-![Duvarlar yeşil, köşeler turuncu, robottan en yakın köşeye noktalı çizgi](docs/screenshot.png)
+![Duvarlar mavi, köşeler pembe, robottan en yakın köşeye noktalı çizgi](docs/screenshot.png)
 
 ## Neler yapabilirsin
 

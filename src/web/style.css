@@ -1,12 +1,12 @@
 :root {
   color-scheme: light;
-  --paper: #f4f7f6; --panel: #ffffff; --ink: #16292d; --soft: #56696d; --line: #d5dfdd;
-  --grid: #e1e9e7; --axis: #b9c8c5; --point: #8a9b9e; --wall: #0b7a68; --mark: #b35900;
+  --paper: #fbf4f3; --panel: #fffcfb; --ink: #453a45; --soft: #7a6a76; --line: #ecdcdc;
+  --grid: #f3e7e6; --axis: #dfcaca; --point: #b3a0ab; --wall: #6d88ad; --mark: #ad5470;
 }
 :root[data-theme="dark"] {
   color-scheme: dark;
-  --paper: #0d1b1f; --panel: #13262b; --ink: #e4efed; --soft: #93a9ab; --line: #26404a;
-  --grid: #172c32; --axis: #2f4b53; --point: #6b8487; --wall: #7fd1c0; --mark: #ffb454;
+  --paper: #272029; --panel: #302833; --ink: #f3e8ec; --soft: #b8a5b2; --line: #483c4a;
+  --grid: #322a35; --axis: #4d404f; --point: #8f7e8c; --wall: #a9c0de; --mark: #f0b0c0;
 }
 * { box-sizing: border-box; margin: 0; scrollbar-width: thin; scrollbar-color: var(--line) transparent; }
 [hidden] { display: none !important; }
